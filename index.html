@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宏雷 HyLan · AI 免费资料库与个人主页</title>
+  <meta name="description" content="宏雷 HyLan 个人网站与 AI 免费资料库：ComfyUI 特调工作流、开源模型网盘、AI 视频硬核实测与独家一键 Skill，按视频期数整理，免费公开直达。">
+  <link rel="icon" type="image/jpeg" href="./assets/avatar.jpg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Top Sticky Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="nav-brand" href="#">
+        <img class="nav-avatar" src="./assets/avatar.jpg" alt="宏雷 HyLan">
+        <span class="nav-title">宏雷 HyLan</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" href="#platforms">常用平台</a>
+        <a class="nav-link" href="#episodes">视频资料库</a>
+        <a class="nav-link" href="#portfolio">作品集</a>
+        <a class="nav-link" href="#about">关于与说明</a>
+      </nav>
+      <button type="button" class="nav-cta" id="nav-latest-btn">最新【56】</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Hero Card -->
+    <section class="hero-wrap" aria-label="站点概览">
+      <div class="hero">
+        <div class="hero-left">
+          <div>
+            <div class="brand-row">
+              <img class="avatar-img" src="./assets/avatar.jpg" alt="宏雷 HyLan 头像">
+              <span class="brand-name">宏雷 HyLan</span>
+              <span class="brand-sep"></span>
+              <span class="status-pill"><i class="dot"></i><span id="hero-count-pill">持续更新 · 已收录 9 期</span></span>
+            </div>
+            <h1>AI 免费资料库</h1>
+            <p class="hero-desc">ComfyUI 特调工作流 · 开源模型网盘 · AI 视频硬核实测 · 独家一键 Skill，按视频期数整理，免费公开直达。</p>
+          </div>
+          <nav class="actions" aria-label="快捷入口">
+            <a class="pill primary" href="#episodes">
+              浏览全部视频资料
+              <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <button type="button" class="pill" id="hero-latest-btn">最新【56】SU 全自动效果图 Skill →</button>
+            <a class="pill gold" href="https://api.seedance.nz/?s=VOKy.x" target="_blank" rel="noopener noreferrer">⚡ 最低价 HappyWan</a>
+          </nav>
+        </div>
+
+        <aside class="glance" aria-label="资料库速览">
+          <div class="glance-head">
+            <span class="glance-title">
+              <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg>
+              资料库速览
+            </span>
+            <span class="glance-tag">FREE · 公开</span>
+          </div>
+          <div class="glance-list">
+            <div class="glance-item">
+              <span class="glance-k">最新更新</span>
+              <span class="glance-v" id="hero-latest-v">第【56】期 · SU 全自动效果图</span>
+            </div>
+            <div class="glance-item">
+              <span class="glance-k">收录期数</span>
+              <span class="glance-v" id="hero-range-v">【48】–【56】共 9 期</span>
+            </div>
+            <div class="glance-item">
+              <span class="glance-k">访问方式</span>
+              <span class="glance-v">免登录直达 · 支持单期链接分享</span>
+            </div>
+          </div>
+          <div class="glance-foot">
+            <span>每期视频发完同步补充</span>
+            <a href="#episodes">直达目录 ↓</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Platforms -->
+    <section class="section" id="platforms" aria-label="常用平台与云端算力入口">
+      <div class="sec-head">
+        <h2>🛠️ 常用平台 &amp; 云端算力入口</h2>
+        <span class="sub">所有链接均完整展示，支持一键复制</span>
+      </div>
+      <div class="flagship" id="flagship-mount"></div>
+      <div class="grid-2" id="platforms-mount"></div>
+    </section>
+
+    <!-- Episodes Directory -->
+    <section class="section" id="episodes" aria-label="每期视频配套资料">
+      <div class="sec-head">
+        <h2>🎬 每期视频配套资料</h2>
+        <span class="sub">点击任意卡片查看本期完整拆解、全部网盘与工作流链接</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters-mount" role="tablist" aria-label="按内容方向筛选"></div>
+        <div class="search-box">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="ep-search" class="search-input" placeholder="搜索期数、模型或关键词（如 SU、可灵、HappyWan）..." aria-label="搜索视频资料">
+        </div>
+      </div>
+
+      <div class="ep-grid" id="episodes-mount"></div>
+    </section>
+
+    <!-- Portfolio Placeholder (Ready for Future Expansion) -->
+    <section class="section" id="portfolio" aria-label="作品集预告">
+      <div class="sec-head">
+        <h2>✨ 个人作品集 &amp; 实验展示</h2>
+        <span class="sub">后续持续上架 AI 短片、建筑室内效果图与视觉实验作品</span>
+      </div>
+      <div class="portfolio-grid">
+        <article class="port-card">
+          <span class="port-tag">建筑 &amp; 室内 AI 渲染</span>
+          <div>
+            <h3>SU 全自动 4K 建筑室内效果图合集</h3>
+            <p>基于自研 SU + Blender 阴天底图与 Material ID 管线的实测建筑与室内空间作品（陆续整理上架）。</p>
+          </div>
+        </article>
+        <article class="port-card">
+          <span class="port-tag">AI 动作短片</span>
+          <div>
+            <h3>可灵 4.5 / HappyWan 45 秒电影级打戏</h3>
+            <p>结合独家打斗导演 Skill 生成的真人武打、3D 游戏 CG 与日漫 Sakuga 高张力短片合集。</p>
+          </div>
+        </article>
+        <article class="port-card">
+          <span class="port-tag">视觉海报 &amp; 工作流</span>
+          <div>
+            <h3>商业海报、信息图与独家 Agent Skill</h3>
+            <p>沉淀高复用 ComfyUI 特调工作流与面向创作者的 AI 智能体自动化工具包。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About & Usage Tips -->
+    <section class="section" id="about" aria-label="使用说明与交流">
+      <aside class="tips">
+        <svg class="ico tips-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></svg>
+        <div class="tips-body">
+          <b>使用小贴士：</b>RunningHub 国内站与海外站的工作流内容完全一致，按自己的网络速度选择即可；运行 ComfyUI 工作流前请先核对工作流内使用的模型版本（如 Checkpoint 与 Diffusion Model 存放目录）；涉及个人 AI Agent 独立版 Skill 的内容可前往 B 站充电 30 元档位进充电会员群领取。所有开源模型与工具仅供学习交流，请严格合法合规使用。
+        </div>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 宏雷 HyLan · AI 免费资料库与个人主页
+    </div>
+  </footer>
+
+  <!-- Episode Detail Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div style="min-width:0">
+          <div class="modal-meta" id="modal-meta"></div>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="modal-share-btn" id="modal-share">复制本期直达链接</button>
+          <button type="button" class="modal-close" id="modal-close" aria-label="关闭窗口">×</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="nav-ep-btn" id="modal-prev">← 上一期</button>
+        <button type="button" class="nav-ep-btn" id="modal-next">下一期 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data/episodes.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
